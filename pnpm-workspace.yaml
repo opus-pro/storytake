@@ -19,6 +19,13 @@ allowUnusedPatches: true
 # "pnpm.overrides", which pnpm >= 10 no longer reads).
 
 overrides:
+  # CVE-2026-133245 (HIGH): parse5 7 has no patched release, fixed in 8.1.1. Cross-major exception: the parser
+  # API is unchanged, but 8 is ESM-only (needs require(esm), Node >=20.19).
+  'parse5@>=7.0.0 <8.1.1': ^8.1.1
+  # CVE-2026-145164, CVE-2026-145165 (HIGH): fixed only in domutils 4.1.0, which drops isTag & co. Scoped to
+  # parents that do not call them; css-select moves to 7, which takes them from domhandler. cheerio 1.x still
+  # needs domutils 3 (cheerio-select 2.1.0 calls the removed functions), so never override domutils globally.
+  'svgo>css-select': ^7.0.0
   # Single React copy across the workspace.
   react: 19.2.4
   react-dom: 19.2.4
