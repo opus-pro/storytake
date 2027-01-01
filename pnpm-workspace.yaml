@@ -104,7 +104,7 @@ overrides:
   'form-data@^4': 4.0.6
   # CVE-2026-48779 (HIGH): ws memory-exhaustion DoS from tiny fragments. Patch
   # bump within 8.x, transitive (@module-federation/*, jsdom).
-  'ws@^8': 8.23.0
+  'ws@^8': 8.23.4
   # CVE-2026-54290 (HIGH): hono CORS middleware reflects any Origin with
   # credentials. Patch bump within 4.x, transitive (@anthropic-ai/claude-agent-sdk
   # -> @modelcontextprotocol/sdk).
@@ -129,11 +129,11 @@ overrides:
   '@babel/plugin-transform-modules-systemjs@^7': 7.29.4 # GHSA-fv7c-fp4j-7gwp (HIGH): var name injection
   # GHSA-5p4m-2wfm-xmqj + CVE-2026-84375 (2026-09-14 sweep); GHSA-h67p-54hq-rp68 (MEDIUM):
   # prototype pollution.
-  'js-yaml@^3': 3.15.2
+  'js-yaml@^3': 3.15.3
   # Same-major transitive copies the package.json direct bumps do not reach.
   # GHSA-5p4m-2wfm-xmqj + CVE-2026-84375 (2026-09-14 sweep); GHSA-h67p-54hq-rp68 (MED)
   # + 2026-07-20 (HIGH): forces transitive 4.x copies.
-  'js-yaml@^4': 4.3.2
+  'js-yaml@^4': 4.3.3
   # CVE-2026-73646 (2026-09-14 sweep); GHSA-qx2v-qp2m-jg93 (MED) + 2026-07-23 (HIGH):
   # bumps 8.4.x-8.5.11 copies.
   # + 2026-10-15 sweep: 8.5.23 (direct dep bumped too).
